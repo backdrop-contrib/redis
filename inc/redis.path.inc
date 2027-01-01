@@ -225,7 +225,6 @@ function _redis_safe_list(mixed $input, int $length, mixed $default = null) {
   return array_pad(array_slice($input, 0, $length), $length, $default);
 }
 
-
 /**
  * Cache system paths for a page.
  *
